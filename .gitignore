@@ -1,0 +1,8 @@
+btk-root/generated/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
+!btk-root/assets/*

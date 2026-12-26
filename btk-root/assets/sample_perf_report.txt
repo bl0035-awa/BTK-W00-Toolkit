@@ -1,0 +1,175 @@
+Cmdline: /system/bin/simpleperf record -e cpu-cycles -f 4000 --duration 2 -o /data/local/tmp/perf_btk_boot6.data -- /system/bin/dd if=/dev/zero of=/dev/null bs=1048576 count=100000
+Arch: arm64
+Event: cpu-cycles (type 0, config 0)
+Samples: 8039
+Event count: 4671000321
+
+Overhead  Command         Pid    Tid    Shared Object                                   Symbol
+64.18%    /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a230f8]
+16.91%    /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a230fc]
+11.89%    /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23100]
+1.54%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a2311c]
+0.92%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b112a0]
+0.58%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b112a4]
+0.48%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111f0]
+0.34%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a3a52a4]
+0.27%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159abea50]
+0.24%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23130]
+0.22%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23140]
+0.13%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a2310c]
+0.11%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b112d4]
+0.06%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111bc]
+0.06%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b11248]
+0.06%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b11258]
+0.06%     /system/bin/dd  11546  11546  /apex/com.android.runtime/lib64/bionic/libc.so  write
+0.05%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a3a5298]
+0.05%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23104]
+0.04%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]elf64_sym const* soinfo_do_lookup_impl<false>(char const*, version_info const*, soinfo**, SymbolLookupList const&, soinfo const*)
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a100c0]
+0.04%     /system/bin/dd  11546  11546  /system/lib64/libcrypto.so                      sha256_block_armv8
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15b209910]
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a3a528c]
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111ac]
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a3a52a8]
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111b0]
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111c8]
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b1129c]
+0.04%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e71ccc]
+0.04%     /system/bin/dd  11546  11546  /apex/com.android.runtime/lib64/bionic/libc.so  read
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b1124c]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b11254]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e0a64c]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111d4]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b11238]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111d0]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a230f4]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a3a52a0]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111b8]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b112d8]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111ec]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111d8]
+0.03%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a3a5290]
+0.02%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]calculate_gnu_hash_neon(char const*)
+0.02%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111e8]
+0.02%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d95f34]
+0.02%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159abea94]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e38b80]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a156ecc]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159abeaa0]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e0a87c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a156e9c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a3a52b0]
+0.01%     /system/bin/dd  11546  11546  /system/bin/toybox                              write_out
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111c0]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111e0]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e38b4c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e09c48]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a230e8]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b11250]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b112b8]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e0a670]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e096e8]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e38b88]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a156ebc]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b112dc]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e096e4]
+0.01%     /system/bin/dd  11546  11546  /system/bin/toybox                              dd_main
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e09824]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a156f0c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e38bbc]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e09f9c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a230f0]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b11240]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e0a694]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b112c0]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23144]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a156f28]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e38b40]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e091ec]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111c4]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b11298]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a156ef4]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b111dc]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23134]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159dbcaa0]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e0a848]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]mmap
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]memcmp
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159dd1000]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]__memcpy
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]android::base::Split(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&)
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15ae0c704]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159de323c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a16566c]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]is_symbol_global_and_defined(soinfo const*, elf64_sym const*)
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]soinfo::is_ohos_so() const
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e21400]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e20a80]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159dd0ff8]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a14fa70]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d98a1c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159da48bc]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]std::__1::__hash_const_iterator<std::__1::__hash_node<std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, NamespaceConfig*>, void*>*> std::__1::__hash_table<std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, NamespaceConfig*>, std::__1::__unordered_map_hasher<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, NamespaceConfig*>, std::__1::hash<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, true>, std::__1::__unordered_map_equal<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, NamespaceConfig*>, std::__1::equal_to<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, true>, std::__1::allocator<std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, NamespaceConfig*> > >::find<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&) const
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23fbc]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d502a4]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d8d308]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d8c728]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a9f56a8]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159c39018]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d99f40]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d8c724]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e35708]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]bool packed_relocate_impl<(RelocMode)1>(Relocator&, sleb128_decoder)
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d8c760]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d8fa80]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]BionicSmallObjectAllocator::free(void*)
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159df86d0]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d5e3a4]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]soinfo::lookup_version_info(VersionTracker const&, unsigned int, char const*, version_info const**)
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a29b5a8]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a24094]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d9c554]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15b209960]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159b74898]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]std::__1::pair<std::__1::__hash_iterator<std::__1::__hash_node<std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, PropertyValue>, void*>*>, bool> std::__1::__hash_table<std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, PropertyValue>, std::__1::__unordered_map_hasher<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, PropertyValue>, std::__1::hash<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, true>, std::__1::__unordered_map_equal<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, PropertyValue>, std::__1::equal_to<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, true>, std::__1::allocator<std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, PropertyValue> > >::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&>, std::__1::tuple<> >(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&>&&, std::__1::tuple<>&&)
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159dbb7d4]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e35554]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d1aa00]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159bfae70]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e7cebc]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a243e0]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a14fa7c]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > std::__1::operator+<char, std::__1::char_traits<char>, std::__1::allocator<char> >(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&)
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23c90]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15a15c640]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]__vfprintf
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]std::__1::__hash_table<std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::pair<std::__1::shared_ptr<unwindstack::Elf>, bool> >, std::__1::__unordered_map_hasher<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::pair<std::__1::shared_ptr<unwindstack::Elf>, bool> >, std::__1::hash<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, true>, std::__1::__unordered_map_equal<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::pair<std::__1::shared_ptr<unwindstack::Elf>, bool> >, std::__1::equal_to<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, true>, std::__1::allocator<std::__1::__hash_value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::pair<std::__1::shared_ptr<unwindstack::Elf>, bool> > > >::__rehash(unsigned long)
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159bfaea8]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]__memchr_aarch64
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15b209694]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d4ad0c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d8eac4]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d17c9c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d703c8]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e21e1c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159ed8100]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]std::__1::__murmur2_or_cityhash<unsigned long, 64ul>::__hash_len_0_to_16(char const*, unsigned long)
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]ContextsSerialized::InitializeContextNodes()
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d60e0c]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15b209cf8]
+0.01%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15b2096d4]
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]BionicAllocator::alloc_impl(unsigned long, unsigned long)
+0.01%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]mprotect
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159dd4c80]
+0.00%     /system/bin/dd  11546  11546  /apex/com.android.runtime/bin/linker64          [linker]soinfo::relocate_relr()
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a23688]
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159a87f5c]
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d50188]
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e3b1ac]
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159da7ed0]
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d2c480]
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159e19d90]
+0.00%     simpleperf      11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d19b84]
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15b209984]
+0.00%     simpleperf      11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd159d19a4c]
+0.00%     /system/bin/dd  11546  11546  [kernel.kallsyms]                               [kernel.kallsyms][+ffffffd15b202008]
