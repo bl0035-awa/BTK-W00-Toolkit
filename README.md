@@ -1,44 +1,46 @@
+**简体中文** | [English](README.en.md) | [繁體中文](README.zh-Hant.md)
+
 # BTK-W00 Toolkit
 
-Temporary root toolkit for the Huawei MatePad 11.5 2023 (`BTK-W00`, HarmonyOS 4.2 / Android 12, kernel `5.10.136-gdbc3851d0f01-dirty`) plus a Windows HWT theme installer.
+华为 MatePad 11.5 2023（`BTK-W00`，HarmonyOS 4.2 / Android 12，内核 `5.10.136-gdbc3851d0f01-dirty`）的临时 root 工具包，附带一个 Windows HWT 主题安装器。
 
-> For your own device only. The root is temporary and disappears on every reboot. The exploit may crash or reboot the device and can cause data loss. One exploit attempt per clean boot.
+> 仅限在自己的设备上使用。root 是临时的，每次重启都会消失。漏洞利用可能导致设备崩溃或重启，也可能造成数据丢失。每次干净开机只能尝试一次漏洞利用。
 
-## Contents
+## 内容
 
-- `btk-root/` — Windows one-click temporary root tool (LSPrivilege W4 + BakaSU late-load), KASLR slide measurement, profile generation, ADB, BakaSU assets.
-- `hwt-installer/` — Windows `.hwt` theme installer using root (GUI, drag-and-drop BAT, CLI).
-- `play-store-fix/` — experimental LSPosed module for the sideloaded Google Play Store, GMS and GSF (privileged-permission workarounds and Play Store installation fixes). Requires temporary root and LSPosed.
-- `btk-root/modules/` — optional LSPosed 2.2.2 and Zygisk Next 1.5.3 release ZIPs plus LSPosed Manager APK.
-- `third_party/LSPrivilege/` — LSPrivilege source used to build the W4 exploit binary.
-- `third_party/licenses/` — third-party notices and license texts.
-- `LICENSE`, `THIRD_PARTY_NOTICES.md`, `DISCLAIMER.md`.
+- `btk-root/` — Windows 一键临时 root 工具（LSPrivilege W4 + BakaSU 延迟加载），包含 KASLR 偏移测量、profile 生成、ADB 和 BakaSU 资源。
+- `hwt-installer/` — 使用 root 的 Windows `.hwt` 主题安装器（GUI、拖放 BAT、CLI）。
+- `play-store-fix/` — 实验性 LSPosed 模块，用于修复以普通用户应用安装的 Google Play 商店、GMS 和 GSF 的特权权限问题及 Play 商店安装失败。需要临时 root 和 LSPosed。
+- `btk-root/modules/` — 可选的 LSPosed 2.2.2 和 Zygisk Next 1.5.3 发布 ZIP，以及 LSPosed Manager APK。
+- `third_party/LSPrivilege/` — 用于构建 W4 漏洞利用程序的 LSPrivilege 源码。
+- `third_party/licenses/` — 第三方声明和许可证文本。
+- `LICENSE`、`THIRD_PARTY_NOTICES.md`、`DISCLAIMER.md`。
 
-## Root quick start
+## Root 快速开始
 
-1. Connect the BTK-W00 with USB debugging enabled and confirm `adb devices` shows it. The tool also ships its own `platform-tools\adb.exe`.
-2. Double-click `btk-root\Root-BTK.bat` and type `YES` when asked. `Prepare-Root.bat` only measures the slide/generates and pushes files, without triggering the exploit.
-3. The tool measures the KASLR slide with the device's `simpleperf`, patches `kernel_phys_load` in the proven base profile, pushes the exploit/root script/BakaSU assets, runs the W4 exploit once through `adb shell -t`, then verifies BakaSU `su`.
-4. To re-activate already installed LSPosed/Zygisk modules after rerooting, run `btk-root\Activate-Modules.bat` (calls `libksud.so soft-reboot`).
-5. If the exploit fails, do **not** run it again in the same boot. Reboot the tablet and run the tool again.
+1. 开启 USB 调试并连接 BTK-W00，确认 `adb devices` 能看到设备。工具也自带 `platform-tools\adb.exe`。
+2. 双击 `btk-root\Root-BTK.bat`，按提示输入 `YES`。`Prepare-Root.bat` 只测量偏移、生成并推送文件，不会触发漏洞利用。
+3. 工具会使用设备上的 `simpleperf` 测量 KASLR 偏移，在已验证的基础 profile 中修改 `kernel_phys_load`，推送漏洞利用程序、root 脚本和 BakaSU 资源，通过 `adb shell -t` 执行一次 W4 漏洞利用，然后验证 BakaSU 的 `su` 是否可用。
+4. 重新 root 后，如果需要重新激活已经安装的 LSPosed/Zygisk 模块，运行 `btk-root\Activate-Modules.bat`（调用 `libksud.so soft-reboot`）。
+5. 如果漏洞利用失败，**不要在同一次开机中再次运行**。重启平板后再运行工具。
 
-Useful options (passed to the BAT/PowerShell): `-Serial <serial>`, `-Force`, `-PrepareOnly`, `-ActivateOnly`, `-SelfTest`. The tool only auto-selects a BTK-W00 and refuses other devices.
+常用参数（传给 BAT/PowerShell）：`-Serial <serial>`、`-Force`、`-PrepareOnly`、`-ActivateOnly`、`-SelfTest`。工具只会自动选择 BTK-W00，并拒绝其他设备。
 
-## HWT installer
+## HWT 安装器
 
-Run `hwt-installer\Install-HWT-Drop.bat` and drag a `.hwt` file onto it, or use `Install-HWT.bat` / `Install-HWT-CLI.bat`. Root is required. Details are in `hwt-installer\README.txt`.
+运行 `hwt-installer\Install-HWT-Drop.bat` 并将 `.hwt` 文件拖到其上，或使用 `Install-HWT.bat` / `Install-HWT-CLI.bat`。需要 root。详情见 `hwt-installer\README.txt`。
 
-## Play Store / GMS fix (experimental)
+## Play 商店 / GMS 修复（实验性）
 
-`play-store-fix/PlayStoreFix.apk` is an LSPosed module for Play Store, GMS and GSF installed as ordinary user apps. It works around privileged-permission crashes, Google account setup stalls, and Play Store install sessions that are aborted because those apps lack system privileges on the BTK-W00. It requires temporary root, LSPosed, and the module's `system` scope. Known limitations, hard-coded Google UIDs, tested versions and installation steps are in [`play-store-fix/README.md`](play-store-fix/README.md).
+`play-store-fix/PlayStoreFix.apk` 是一个 LSPosed 模块，用于修复以普通用户应用安装的 Play 商店、GMS 和 GSF。它绕过特权权限崩溃、Google 账号设置卡住和 Play 商店安装会话被错误终止的问题（这些应用在 BTK-W00 上缺少系统特权）。需要临时 root、LSPosed 和模块的 `system` 作用域。已知限制、写死的 Google UID、测试版本和安装步骤见 [`play-store-fix/README.md`](play-store-fix/README.md)。
 
-## Root chain notes
+## Root 链说明
 
-- Kernel text range used for the slide search: `0xffffffc010000000`..`0xffffffc011830000`, 2 MB aligned.
-- The profile base's `kernel_phys_load` for `slide=0x1149a00000` is `0x51d9a00000`; for a measured slide `s`, the field is written as `s + 0x4090000000`.
-- W4 writes `sig_enforce` through `empty_zero_page=0x280e300`; the root handoff script insmods the BTK-adapted BakaSU shim and late-loads it.
-- A boot-id marker blocks a second exploit attempt in the same boot.
+- 用于搜索偏移的内核文本范围：`0xffffffc010000000`..`0xffffffc011830000`，按 2 MB 对齐。
+- 基础 profile 中 `slide=0x1149a00000` 对应的 `kernel_phys_load` 为 `0x51d9a00000`；对于测得的偏移 `s`，该字段写入 `s + 0x4090000000`。
+- W4 通过 `empty_zero_page=0x280e300` 写入 `sig_enforce`；root 交接脚本会 insmod 适配 BTK 的 BakaSU shim 并进行延迟加载。
+- boot-id 标记会阻止在同一次开机中第二次尝试漏洞利用。
 
-## License
+## 许可证
 
-GPL-3.0. See `LICENSE`, `THIRD_PARTY_NOTICES.md` and `DISCLAIMER.md`. Third-party components remain under their own licenses; their notices are reproduced under `third_party/licenses/` and in the bundled release archives.
+GPL-3.0。见 `LICENSE`、`THIRD_PARTY_NOTICES.md` 和 `DISCLAIMER.md`。第三方组件仍受各自许可证约束；相关声明位于 `third_party/licenses/` 和随附的发布压缩包中。
