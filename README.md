@@ -8,6 +8,7 @@ Temporary root toolkit for the Huawei MatePad 11.5 2023 (`BTK-W00`, HarmonyOS 4.
 
 - `btk-root/` — Windows one-click temporary root tool (LSPrivilege W4 + BakaSU late-load), KASLR slide measurement, profile generation, ADB, BakaSU assets.
 - `hwt-installer/` — Windows `.hwt` theme installer using root (GUI, drag-and-drop BAT, CLI).
+- `play-store-fix/` — experimental LSPosed module for the sideloaded Google Play Store, GMS and GSF (privileged-permission workarounds and Play Store installation fixes). Requires temporary root and LSPosed.
 - `btk-root/modules/` — optional LSPosed 2.2.2 and Zygisk Next 1.5.3 release ZIPs plus LSPosed Manager APK.
 - `third_party/LSPrivilege/` — LSPrivilege source used to build the W4 exploit binary.
 - `third_party/licenses/` — third-party notices and license texts.
@@ -26,6 +27,10 @@ Useful options (passed to the BAT/PowerShell): `-Serial <serial>`, `-Force`, `-P
 ## HWT installer
 
 Run `hwt-installer\Install-HWT-Drop.bat` and drag a `.hwt` file onto it, or use `Install-HWT.bat` / `Install-HWT-CLI.bat`. Root is required. Details are in `hwt-installer\README.txt`.
+
+## Play Store / GMS fix (experimental)
+
+`play-store-fix/PlayStoreFix.apk` is an LSPosed module for Play Store, GMS and GSF installed as ordinary user apps. It works around privileged-permission crashes, Google account setup stalls, and Play Store install sessions that are aborted because those apps lack system privileges on the BTK-W00. It requires temporary root, LSPosed, and the module's `system` scope. Known limitations, hard-coded Google UIDs, tested versions and installation steps are in [`play-store-fix/README.md`](play-store-fix/README.md).
 
 ## Root chain notes
 
