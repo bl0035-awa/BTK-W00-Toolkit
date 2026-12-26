@@ -2,6 +2,8 @@
 
 # BTK-W00 Toolkit
 
+[![license: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat)](LICENSE) ![language: PowerShell](https://img.shields.io/badge/language-PowerShell-blue?style=flat) ![platform: Windows / Android 12](https://img.shields.io/badge/platform-Windows%20%2F%20Android%2012-blue?style=flat) ![device: BTK-W00](https://img.shields.io/badge/device-BTK--W00-blue?style=flat) ![root: BakaSU + LSPosed](https://img.shields.io/badge/root-BakaSU%20%2B%20LSPosed-blue?style=flat)
+
 華為 MatePad 11.5 2023（`BTK-W00`，HarmonyOS 4.2 / Android 12，核心 `5.10.136-gdbc3851d0f01-dirty`）的臨時 root 工具包，附帶一個 Windows HWT 主題安裝器。
 
 > 僅限在自己的裝置上使用。root 是臨時的，每次重啟都會消失。漏洞利用可能導致裝置崩潰或重啟，也可能造成資料遺失。每次乾淨開機只能嘗試一次漏洞利用。

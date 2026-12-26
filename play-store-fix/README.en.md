@@ -2,6 +2,8 @@
 
 # Play Store / GMS permission fix
 
+[![license: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat)](../LICENSE) ![language: Java](https://img.shields.io/badge/language-Java-blue?style=flat) ![platform: Android 12](https://img.shields.io/badge/platform-Android%2012-blue?style=flat) ![framework: LSPosed / Xposed API 82](https://img.shields.io/badge/framework-LSPosed%20%2F%20Xposed%20API%2082-blue?style=flat) ![version: 1.0](https://img.shields.io/badge/version-1.0-blue?style=flat) ![root: required](https://img.shields.io/badge/root-required-blue?style=flat)
+
 An experimental legacy-Xposed/LSPosed module for a Huawei MatePad 11.5 2023 (`BTK-W00`, HarmonyOS 4.2 / Android 12, API 31) where Google Play Store, Google Play services (GMS) and Google Services Framework (GSF) are installed as ordinary user apps. It bypasses privileged permission checks that otherwise crash the Google apps, stall Google account setup, or abort Play Store install sessions.
 
 > **Use at your own risk.** The module runs inside `system_server` and changes permission checks for Google UIDs. It is intended only for a rooted, temporarily rooted BTK-W00 test device. A wrong setup can cause framework instability or a bootloop. There is no warranty. The root is temporary and disappears after a normal reboot.

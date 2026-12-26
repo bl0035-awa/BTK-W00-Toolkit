@@ -2,6 +2,8 @@
 
 # Play 商店 / GMS 權限修復
 
+[![license: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat)](../LICENSE) ![language: Java](https://img.shields.io/badge/language-Java-blue?style=flat) ![platform: Android 12](https://img.shields.io/badge/platform-Android%2012-blue?style=flat) ![framework: LSPosed / Xposed API 82](https://img.shields.io/badge/framework-LSPosed%20%2F%20Xposed%20API%2082-blue?style=flat) ![version: 1.0](https://img.shields.io/badge/version-1.0-blue?style=flat) ![root: required](https://img.shields.io/badge/root-required-blue?style=flat)
+
 這是一個實驗性舊版 Xposed/LSPosed 模組，適用於華為 MatePad 11.5 2023（`BTK-W00`，HarmonyOS 4.2 / Android 12，API 31）上以普通使用者應用方式安裝的 Google Play 商店、Google Play 服務（GMS）和 Google 服務框架（GSF）。它繞過會導致 Google 應用崩潰、Google 帳號設定卡住，以及 Play 商店安裝會話被終止的特權權限檢查。
 
 > **風險自負。** 該模組執行在 `system_server` 中，並會修改針對 Google UID 的權限檢查。它僅適用於已臨時 root 的 BTK-W00 測試裝置。配置錯誤可能導致框架不穩定或卡開機迴圈。不提供任何擔保。root 是臨時的，正常重啟後即消失。

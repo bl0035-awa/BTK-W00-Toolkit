@@ -2,6 +2,8 @@
 
 # BTK-W00 Toolkit
 
+[![license: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat)](LICENSE) ![language: PowerShell](https://img.shields.io/badge/language-PowerShell-blue?style=flat) ![platform: Windows / Android 12](https://img.shields.io/badge/platform-Windows%20%2F%20Android%2012-blue?style=flat) ![device: BTK-W00](https://img.shields.io/badge/device-BTK--W00-blue?style=flat) ![root: BakaSU + LSPosed](https://img.shields.io/badge/root-BakaSU%20%2B%20LSPosed-blue?style=flat)
+
 Temporary root toolkit for the Huawei MatePad 11.5 2023 (`BTK-W00`, HarmonyOS 4.2 / Android 12, kernel `5.10.136-gdbc3851d0f01-dirty`) plus a Windows HWT theme installer.
 
 > For your own device only. The root is temporary and disappears on every reboot. The exploit may crash or reboot the device and can cause data loss. One exploit attempt per clean boot.
